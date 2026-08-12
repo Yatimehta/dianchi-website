@@ -106,7 +106,7 @@ export default function AccountPage() {
                 <span style={{ display: 'block', fontSize: '0.65rem', fontWeight: '600', textTransform: 'uppercase', color: 'var(--text-secondary)', letterSpacing: '0.1em', marginBottom: '4px' }}>Registered Email</span>
                 <span>{user.email}</span>
               </div>
-              {user && (['john.doe@dianchi.com', 'yati@dianchi.com'].includes(user.email) || user.role === 'admin') && (
+              {user && (['admin@dianchi.com', 'dianchi@dianchi.com'].includes(user.email) || user.role === 'admin') && (
                 <div style={{ marginBottom: '16px' }}>
                   <span style={{ display: 'block', fontSize: '0.65rem', fontWeight: '600', textTransform: 'uppercase', color: 'var(--color-gold)', letterSpacing: '0.1em', marginBottom: '4px' }}>Administrative Access</span>
                   <Link

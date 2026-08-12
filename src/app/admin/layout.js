@@ -6,7 +6,7 @@ import { useEffect } from 'react';
 import Link from 'next/link';
 
 // List of administrator email addresses
-const ADMIN_EMAILS = ['john.doe@dianchi.com', 'yati@dianchi.com'];
+const ADMIN_EMAILS = ['admin@dianchi.com', 'dianchi@dianchi.com'];
 
 export default function AdminLayout({ children }) {
   const { user, loading } = useAuth();
