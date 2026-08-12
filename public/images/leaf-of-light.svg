@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Soft Shadows -->
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <!-- Silver/Plat -->
+    <linearGradient id="plat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#d1d5db" />
+      <stop offset="100%" stop-color="#6b7280" />
+    </linearGradient>
+    <!-- Gold accent center core -->
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6d365" />
+      <stop offset="100%" stop-color="#bf953f" />
+    </linearGradient>
+  </defs>
+
+  <!-- Clean Plain White Background -->
+  <rect width="100%" height="100%" fill="#ffffff" />
+
+  <!-- Shadow / Reflection -->
+  <ellipse cx="140" cy="330" rx="30" ry="6" fill="url(#shadow)" />
+  <ellipse cx="260" cy="330" rx="30" ry="6" fill="url(#shadow)" />
+
+  <!-- LEFT EARRING -->
+  <g transform="translate(140, 100)" filter="drop-shadow(0 6px 12px rgba(0,0,0,0.1))">
+    <!-- Hook -->
+    <path d="M0,-20 C-10,-20 -10,0 0,5" fill="none" stroke="url(#plat)" stroke-width="2.2" />
+    <circle cx="0" cy="8" r="3" fill="none" stroke="url(#plat)" stroke-width="1.5" />
+
+    <!-- Teardrop/Leaf Main Piece -->
+    <g transform="translate(0, 75)">
+      <!-- Outer leaf loop (Platinum + diamonds) -->
+      <path d="M0,-55 C18,-30 20,5 0,15 C-20,5 -18,-30 0,-55 Z" fill="url(#plat)" stroke="#9ca3af" stroke-width="0.5" />
+      <path d="M0,-52 C15,-28 17,3 0,12 C-15,3 -12,-28 0,-52 Z" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="2,3" />
+
+      <!-- Inner gold drop element -->
+      <path d="M0,-35 C10,-18 10,0 0,6 C-10,0 -10,-18 0,-35 Z" fill="url(#gold)" />
+      <!-- Center stone -->
+      <circle cx="0" cy="-12" r="3" fill="#ffffff" filter="drop-shadow(0 0 2px #fff)" />
+      <circle cx="0" cy="-12" r="1" fill="#e2e8f0" />
+    </g>
+  </g>
+
+  <!-- RIGHT EARRING -->
+  <g transform="translate(260, 100)" filter="drop-shadow(0 6px 12px rgba(0,0,0,0.1))">
+    <!-- Hook -->
+    <path d="M0,-20 C-10,-20 -10,0 0,5" fill="none" stroke="url(#plat)" stroke-width="2.2" />
+    <circle cx="0" cy="8" r="3" fill="none" stroke="url(#plat)" stroke-width="1.5" />
+
+    <!-- Teardrop/Leaf Main Piece -->
+    <g transform="translate(0, 75)">
+      <!-- Outer leaf loop (Platinum + diamonds) -->
+      <path d="M0,-55 C18,-30 20,5 0,15 C-20,5 -18,-30 0,-55 Z" fill="url(#plat)" stroke="#9ca3af" stroke-width="0.5" />
+      <path d="M0,-52 C15,-28 17,3 0,12 C-15,3 -12,-28 0,-52 Z" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="2,3" />
+
+      <!-- Inner gold drop element -->
+      <path d="M0,-35 C10,-18 10,0 0,6 C-10,0 -10,-18 0,-35 Z" fill="url(#gold)" />
+      <!-- Center stone -->
+      <circle cx="0" cy="-12" r="3" fill="#ffffff" filter="drop-shadow(0 0 2px #fff)" />
+      <circle cx="0" cy="-12" r="1" fill="#e2e8f0" />
+    </g>
+  </g>
+</svg>

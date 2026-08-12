@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fafafc" />
+      <stop offset="100%" stop-color="#f0f0f4" />
+    </linearGradient>
+    <!-- Soft Shadows -->
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <!-- Gunmetal / Dark Gold Metallic Gradients -->
+    <linearGradient id="dark-metal-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64748b" />
+      <stop offset="50%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <!-- Cosmic Deep Violet/Blue Gemstone -->
+    <radialGradient id="cosmic-stone" cx="0.5" cy="0.5" r="0.5" fx="0.4" fy="0.4">
+      <stop offset="0%" stop-color="#ec4899" />      <!-- vibrant pink/magenta -->
+      <stop offset="50%" stop-color="#8b5cf6" />     <!-- violet -->
+      <stop offset="100%" stop-color="#1e1b4b" />    <!-- deep space blue -->
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bg-grad)" />
+
+  <!-- Shadows -->
+  <ellipse cx="140" cy="300" rx="30" ry="6" fill="url(#shadow)" />
+  <ellipse cx="260" cy="300" rx="30" ry="6" fill="url(#shadow)" />
+
+  <!-- Left Stud -->
+  <g transform="translate(140, 180)" filter="drop-shadow(0px 6px 10px rgba(0,0,0,0.14))">
+    <!-- Square Bezel Outer (Dark Gunmetal Frame) -->
+    <rect x="-35" y="-35" width="70" height="70" rx="12" fill="url(#dark-metal-grad)" stroke="#1e293b" stroke-width="1" />
+    
+    <!-- Outer Black Diamond Pavé Halo (Dots on border) -->
+    <rect x="-30" y="-30" width="60" height="60" rx="9" fill="none" stroke="#e2e8f0" stroke-width="3" stroke-dasharray="3,3" />
+    <rect x="-30" y="-30" width="60" height="60" rx="9" fill="none" stroke="#f472b6" stroke-width="1" stroke-dasharray="1,5" />
+    
+    <!-- Inner Bezel Ring (Gold Tone accent) -->
+    <rect x="-20" y="-20" width="40" height="40" rx="6" fill="none" stroke="#fbbf24" stroke-width="1.2" />
+    
+    <!-- Cosmic Cushion Gemstone -->
+    <rect x="-17" y="-17" width="34" height="34" rx="4" fill="url(#cosmic-stone)" />
+    <!-- Stellar Sparkle Facets -->
+    <circle cx="-6" cy="-6" r="1.5" fill="#ffffff" filter="drop-shadow(0 0 1px #fff)" />
+    <circle cx="6" cy="6" r="1.5" fill="#ffffff" filter="drop-shadow(0 0 1px #fff)" />
+    <polygon points="0,-12 3,0 12,0 3,3 0,12 -3,3 -12,0 -3,0" fill="#ffffff" opacity="0.6" transform="scale(0.8)" />
+  </g>
+
+  <!-- Right Stud -->
+  <g transform="translate(260, 180)" filter="drop-shadow(0px 6px 10px rgba(0,0,0,0.14))">
+    <!-- Square Bezel Outer (Dark Gunmetal Frame) -->
+    <rect x="-35" y="-35" width="70" height="70" rx="12" fill="url(#dark-metal-grad)" stroke="#1e293b" stroke-width="1" />
+    
+    <!-- Outer Black Diamond Pavé Halo (Dots on border) -->
+    <rect x="-30" y="-30" width="60" height="60" rx="9" fill="none" stroke="#e2e8f0" stroke-width="3" stroke-dasharray="3,3" />
+    <rect x="-30" y="-30" width="60" height="60" rx="9" fill="none" stroke="#f472b6" stroke-width="1" stroke-dasharray="1,5" />
+    
+    <!-- Inner Bezel Ring (Gold Tone accent) -->
+    <rect x="-20" y="-20" width="40" height="40" rx="6" fill="none" stroke="#fbbf24" stroke-width="1.2" />
+    
+    <!-- Cosmic Cushion Gemstone -->
+    <rect x="-17" y="-17" width="34" height="34" rx="4" fill="url(#cosmic-stone)" />
+    <!-- Stellar Sparkle Facets -->
+    <circle cx="-6" cy="-6" r="1.5" fill="#ffffff" filter="drop-shadow(0 0 1px #fff)" />
+    <circle cx="6" cy="6" r="1.5" fill="#ffffff" filter="drop-shadow(0 0 1px #fff)" />
+    <polygon points="0,-12 3,0 12,0 3,3 0,12 -3,3 -12,0 -3,0" fill="#ffffff" opacity="0.6" transform="scale(0.8)" />
+  </g>
+</svg>

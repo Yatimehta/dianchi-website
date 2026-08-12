@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Soft Shadows -->
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <!-- Platinum / White Gold -->
+    <linearGradient id="plat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="60%" stop-color="#cbd5e1" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+    <!-- Deep Blue Enamel -->
+    <linearGradient id="blue-enamel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="50%" stop-color="#1d4ed8" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+  </defs>
+
+  <!-- Clean Plain White Background -->
+  <rect width="100%" height="100%" fill="#ffffff" />
+
+  <!-- Shadow / Reflection -->
+  <ellipse cx="200" cy="340" rx="75" ry="12" fill="url(#shadow)" />
+
+  <!-- Twisted Ring Band (Bottom) -->
+  <g transform="translate(200, 240)">
+    <ellipse cx="0" cy="40" rx="35" ry="25" fill="none" stroke="url(#plat)" stroke-width="8" />
+    <path d="M-30,48 Q0,25 30,48" fill="none" stroke="url(#plat)" stroke-width="7" />
+  </g>
+
+  <!-- Flower Head -->
+  <g transform="translate(200, 175)" filter="drop-shadow(0 10px 20px rgba(0,0,0,0.2))">
+    <!-- 5 Orchid petals, fully paved outer edge, deep blue enamel center -->
+    <g id="petals">
+      <!-- Petal 1 -->
+      <path d="M0,0 C-25,-55 25,-55 0,0" fill="url(#blue-enamel)" stroke="url(#plat)" stroke-width="2" />
+      <path d="M0,0 C-22,-50 22,-50 0,0" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="2,3" />
+      <!-- Petal 2 -->
+      <path d="M0,0 C-25,-55 25,-55 0,0" fill="url(#blue-enamel)" stroke="url(#plat)" stroke-width="2" transform="rotate(72)" />
+      <path d="M0,0 C-22,-50 22,-50 0,0" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="2,3" transform="rotate(72)" />
+      <!-- Petal 3 -->
+      <path d="M0,0 C-25,-55 25,-55 0,0" fill="url(#blue-enamel)" stroke="url(#plat)" stroke-width="2" transform="rotate(144)" />
+      <path d="M0,0 C-22,-50 22,-50 0,0" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="2,3" transform="rotate(144)" />
+      <!-- Petal 4 -->
+      <path d="M0,0 C-25,-55 25,-55 0,0" fill="url(#blue-enamel)" stroke="url(#plat)" stroke-width="2" transform="rotate(216)" />
+      <path d="M0,0 C-22,-50 22,-50 0,0" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="2,3" transform="rotate(216)" />
+      <!-- Petal 5 -->
+      <path d="M0,0 C-25,-55 25,-55 0,0" fill="url(#blue-enamel)" stroke="url(#plat)" stroke-width="2" transform="rotate(288)" />
+      <path d="M0,0 C-22,-50 22,-50 0,0" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="2,3" transform="rotate(288)" />
+    </g>
+
+    <!-- Center gold tips and diamonds -->
+    <circle cx="0" cy="0" r="12" fill="url(#plat)" stroke="#94a3b8" stroke-width="1" />
+    <circle cx="0" cy="0" r="6" fill="#ffffff" filter="drop-shadow(0 0 2px #fff)" />
+  </g>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fafafc" />
+      <stop offset="100%" stop-color="#f0f0f4" />
+    </linearGradient>
+    <!-- Soft Shadows -->
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <!-- Platinum/White Gold Gradients -->
+    <linearGradient id="metal-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+    <!-- Iridescent Moonstone Center -->
+    <radialGradient id="moonstone-grad" cx="0.5" cy="0.5" r="0.5" fx="0.3" fy="0.3">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="40%" stop-color="#e0f2fe" />     <!-- soft sky blue -->
+      <stop offset="70%" stop-color="#fef08a" stop-opacity="0.6" /> <!-- soft gold/pink hint -->
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bg-grad)" />
+
+  <!-- Shadows -->
+  <ellipse cx="140" cy="300" rx="30" ry="6" fill="url(#shadow)" />
+  <ellipse cx="260" cy="300" rx="30" ry="6" fill="url(#shadow)" />
+
+  <!-- Left Stud -->
+  <g transform="translate(140, 180)" filter="drop-shadow(0px 6px 10px rgba(0,0,0,0.12))">
+    <!-- Square Bezel Outer (Halo frame) -->
+    <rect x="-35" y="-35" width="70" height="70" rx="12" fill="url(#metal-grad)" stroke="#cbd5e1" stroke-width="0.8" />
+    
+    <!-- Outer Diamond Pavé Halo (Dots on border) -->
+    <rect x="-30" y="-30" width="60" height="60" rx="9" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="2,3.5" filter="drop-shadow(0 0 1px #fff)" />
+    
+    <!-- Inner Bezel Ring -->
+    <rect x="-20" y="-20" width="40" height="40" rx="6" fill="url(#metal-grad)" stroke="#94a3b8" stroke-width="0.5" />
+    
+    <!-- Square Cushion-cut Moonstone Center Gem -->
+    <rect x="-17" y="-17" width="34" height="34" rx="4" fill="url(#moonstone-grad)" />
+    <!-- Gemstone Facet Shimmer -->
+    <path d="M-17,-17 L17,17 M-17,17 L17,-17" stroke="#ffffff" stroke-width="0.5" opacity="0.3" />
+    <circle cx="0" cy="0" r="10" fill="#ffffff" opacity="0.15" filter="blur(2px)" />
+  </g>
+
+  <!-- Right Stud -->
+  <g transform="translate(260, 180)" filter="drop-shadow(0px 6px 10px rgba(0,0,0,0.12))">
+    <!-- Square Bezel Outer (Halo frame) -->
+    <rect x="-35" y="-35" width="70" height="70" rx="12" fill="url(#metal-grad)" stroke="#cbd5e1" stroke-width="0.8" />
+    
+    <!-- Outer Diamond Pavé Halo (Dots on border) -->
+    <rect x="-30" y="-30" width="60" height="60" rx="9" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="2,3.5" filter="drop-shadow(0 0 1px #fff)" />
+    
+    <!-- Inner Bezel Ring -->
+    <rect x="-20" y="-20" width="40" height="40" rx="6" fill="url(#metal-grad)" stroke="#94a3b8" stroke-width="0.5" />
+    
+    <!-- Square Cushion-cut Moonstone Center Gem -->
+    <rect x="-17" y="-17" width="34" height="34" rx="4" fill="url(#moonstone-grad)" />
+    <!-- Gemstone Facet Shimmer -->
+    <path d="M-17,-17 L17,17 M-17,17 L17,-17" stroke="#ffffff" stroke-width="0.5" opacity="0.3" />
+    <circle cx="0" cy="0" r="10" fill="#ffffff" opacity="0.15" filter="blur(2px)" />
+  </g>
+</svg>

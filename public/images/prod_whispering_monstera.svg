@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fafafc" />
+      <stop offset="100%" stop-color="#f0f0f4" />
+    </linearGradient>
+    <!-- Soft Shadows -->
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <!-- Gold Bronze Metallics -->
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#edd39b" />
+      <stop offset="50%" stop-color="#d9b671" />
+      <stop offset="100%" stop-color="#9e7a37" />
+    </linearGradient>
+    <linearGradient id="gold-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef8e7" />
+      <stop offset="100%" stop-color="#c19951" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bg-grad)" />
+
+  <!-- Shadows -->
+  <ellipse cx="140" cy="310" rx="35" ry="7" fill="url(#shadow)" />
+  <ellipse cx="260" cy="310" rx="35" ry="7" fill="url(#shadow)" />
+
+  <!-- Left Monstera Stud -->
+  <g transform="translate(140, 180)" filter="drop-shadow(0px 8px 12px rgba(0,0,0,0.12))">
+    <!-- Monstera Leaf Shape -->
+    <path d="M0,-60 
+             C10,-55 25,-40 28,-25 
+             C30,-28 35,-22 38,-15
+             C30,-12 36,0 38,8
+             C26,6 30,22 24,28
+             C12,32 15,42 0,40
+             C-15,42 -12,32 -24,28
+             C-30,22 -26,6 -38,8
+             C-36,0 -30,-12 -38,-15
+             C-35,-22 -30,-28 -28,-25
+             C-25,-40 -10,-55 0,-60 Z" fill="url(#gold-grad)" stroke="#927131" stroke-width="0.8" />
+    
+    <!-- Cutouts/Slits of Monstera Leaf -->
+    <path d="M12,-20 C20,-16 22,-12 24,-10 C20,-8 10,-12 12,-20 Z" fill="url(#bg-grad)" />
+    <path d="M14,0 C22,2 25,6 26,8 C20,8 12,5 14,0 Z" fill="url(#bg-grad)" />
+    <path d="M10,18 C18,22 19,25 20,28 C14,26 8,22 10,18 Z" fill="url(#bg-grad)" />
+    
+    <path d="-12,-20 C-20,-16 -22,-12 -24,-10 C-20,-8 -10,-12 -12,-20 Z" fill="url(#bg-grad)" />
+    <path d="-14,0 C-22,2 -25,6 -26,8 C-20,8 -12,5 -14,0 Z" fill="url(#bg-grad)" />
+    <path d="-10,18 C-18,22 -19,25 -20,28 C-14,26 -8,22 -10,18 Z" fill="url(#bg-grad)" />
+
+    <!-- Center Vein -->
+    <path d="M0,-50 C0,-10 0,20 0,35" fill="none" stroke="url(#gold-light)" stroke-width="2.5" />
+
+    <!-- Scattered Diamond Accents -->
+    <circle cx="8" cy="-35" r="3.2" fill="#ffffff" filter="drop-shadow(0 0 1px #fff)" />
+    <circle cx="-10" cy="-28" r="2.8" fill="#ffffff" filter="drop-shadow(0 0 1px #fff)" />
+    <circle cx="12" cy="-8" r="2.8" fill="#ffffff" filter="drop-shadow(0 0 1px #fff)" />
+    <circle cx="-8" cy="8" r="3.2" fill="#ffffff" filter="drop-shadow(0 0 1px #fff)" />
+    <circle cx="5" cy="22" r="2.5" fill="#ffffff" filter="drop-shadow(0 0 1px #fff)" />
+  </g>
+
+  <!-- Right Monstera Stud -->
+  <g transform="translate(260, 180)" filter="drop-shadow(0px 8px 12px rgba(0,0,0,0.12))">
+    <!-- Monstera Leaf Shape -->
+    <path d="M0,-60 
+             C10,-55 25,-40 28,-25 
+             C30,-28 35,-22 38,-15
+             C30,-12 36,0 38,8
+             C26,6 30,22 24,28
+             C12,32 15,42 0,40
+             C-15,42 -12,32 -24,28
+             C-30,22 -26,6 -38,8
+             C-36,0 -30,-12 -38,-15
+             C-35,-22 -30,-28 -28,-25
+             C-25,-40 -10,-55 0,-60 Z" fill="url(#gold-grad)" stroke="#927131" stroke-width="0.8" />
+    
+    <!-- Cutouts/Slits of Monstera Leaf -->
+    <path d="M12,-20 C20,-16 22,-12 24,-10 C20,-8 10,-12 12,-20 Z" fill="url(#bg-grad)" />
+    <path d="M14,0 C22,2 25,6 26,8 C20,8 12,5 14,0 Z" fill="url(#bg-grad)" />
+    <path d="M10,18 C18,22 19,25 20,28 C14,26 8,22 10,18 Z" fill="url(#bg-grad)" />
+    
+    <path d="-12,-20 C-20,-16 -22,-12 -24,-10 C-20,-8 -10,-12 -12,-20 Z" fill="url(#bg-grad)" />
+    <path d="-14,0 C-22,2 -25,6 -26,8 C-20,8 -12,5 -14,0 Z" fill="url(#bg-grad)" />
+    <path d="-10,18 C-18,22 -19,25 -20,28 C-14,26 -8,22 -10,18 Z" fill="url(#bg-grad)" />
+
+    <!-- Center Vein -->
+    <path d="M0,-50 C0,-10 0,20 0,35" fill="none" stroke="url(#gold-light)" stroke-width="2.5" />
+
+    <!-- Scattered Diamond Accents -->
+    <circle cx="8" cy="-35" r="3.2" fill="#ffffff" filter="drop-shadow(0 0 1px #fff)" />
+    <circle cx="-10" cy="-28" r="2.8" fill="#ffffff" filter="drop-shadow(0 0 1px #fff)" />
+    <circle cx="12" cy="-8" r="2.8" fill="#ffffff" filter="drop-shadow(0 0 1px #fff)" />
+    <circle cx="-8" cy="8" r="3.2" fill="#ffffff" filter="drop-shadow(0 0 1px #fff)" />
+    <circle cx="5" cy="22" r="2.5" fill="#ffffff" filter="drop-shadow(0 0 1px #fff)" />
+  </g>
+</svg>

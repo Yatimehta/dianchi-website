@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Soft Shadows -->
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <!-- Gold Metallic -->
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6d365" />
+      <stop offset="100%" stop-color="#bf953f" />
+    </linearGradient>
+    <!-- Colorful Enamels -->
+    <linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <linearGradient id="magenta" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#be185d" />
+    </linearGradient>
+  </defs>
+
+  <!-- Clean Plain White Background -->
+  <rect width="100%" height="100%" fill="#ffffff" />
+
+  <!-- Shadow / Reflection -->
+  <ellipse cx="200" cy="340" rx="90" ry="12" fill="url(#shadow)" />
+
+  <!-- Bracelet (Prism Oval Bracelet - angled oval cuff) -->
+  <g transform="translate(200, 185) rotate(-15)" filter="drop-shadow(0 8px 16px rgba(0,0,0,0.12))">
+    <!-- Back of the cuff (shadowed/darker) -->
+    <ellipse cx="0" cy="0" rx="98" ry="58" fill="none" stroke="#78350f" stroke-width="12" opacity="0.3" />
+    
+    <!-- Front main body -->
+    <ellipse cx="0" cy="0" rx="100" ry="60" fill="none" stroke="url(#gold)" stroke-width="14" />
+
+    <!-- Color segments (using stroke-dasharray overlay tricks) -->
+    <!-- Teal segment -->
+    <path d="M-80,36 A100,60 0 0,0 -40,55" fill="none" stroke="url(#teal)" stroke-width="10" />
+    <!-- Magenta segment -->
+    <path d="M-30,57 A100,60 0 0,0 20,58" fill="none" stroke="url(#magenta)" stroke-width="10" />
+    <!-- Blue segment -->
+    <path d="M30,57 A100,60 0 0,0 80,36" fill="none" stroke="url(#blue)" stroke-width="10" />
+
+    <!-- Left Upper segments -->
+    <path d="M-80,-36 A100,60 0 0,1 -40,-55" fill="none" stroke="url(#blue)" stroke-width="10" />
+    <path d="M-30,-57 A100,60 0 0,1 20,-58" fill="none" stroke="url(#teal)" stroke-width="10" />
+    <path d="M30,-57 A100,60 0 0,1 80,-36" fill="none" stroke="url(#magenta)" stroke-width="10" />
+
+    <!-- Gemstone Accents (Separation gold studs + diamonds) -->
+    <g fill="#ffffff">
+      <!-- Studs along the rim -->
+      <circle cx="-83" cy="33" r="3" stroke="url(#gold)" stroke-width="1" />
+      <circle cx="-35" cy="56" r="3" stroke="url(#gold)" stroke-width="1" />
+      <circle cx="25" cy="58" r="3" stroke="url(#gold)" stroke-width="1" />
+      <circle cx="83" cy="33" r="3" stroke="url(#gold)" stroke-width="1" />
+
+      <circle cx="-83" cy="-33" r="3" stroke="url(#gold)" stroke-width="1" />
+      <circle cx="-35" cy="-56" r="3" stroke="url(#gold)" stroke-width="1" />
+      <circle cx="25" cy="-58" r="3" stroke="url(#gold)" stroke-width="1" />
+      <circle cx="83" cy="-33" r="3" stroke="url(#gold)" stroke-width="1" />
+    </g>
+
+    <!-- Diamond sparkles -->
+    <g fill="#ffffff">
+      <polygon points="-83,28 -80,33 -83,38 -86,33" />
+      <polygon points="25,53 28,58 25,63 22,58" />
+      <polygon points="-35,-61 -32,-56 -35,-51 -38,-56" />
+    </g>
+  </g>
+</svg>

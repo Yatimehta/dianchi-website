@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Soft Shadows -->
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <!-- Gold Metallic -->
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6d365" />
+      <stop offset="100%" stop-color="#bf953f" />
+    </linearGradient>
+    <!-- Seafoam Ombre -->
+    <linearGradient id="seafoam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5eead4" />      <!-- Seafoam light -->
+      <stop offset="50%" stop-color="#14b8a6" />     <!-- Teal -->
+      <stop offset="100%" stop-color="#0f766e" />    <!-- Teal dark -->
+    </linearGradient>
+    <!-- Blue Flower petals -->
+    <linearGradient id="blue-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Clean Plain White Background -->
+  <rect width="100%" height="100%" fill="#ffffff" />
+
+  <!-- Shadow / Reflection -->
+  <ellipse cx="140" cy="335" rx="35" ry="7" fill="url(#shadow)" />
+  <ellipse cx="260" cy="335" rx="35" ry="7" fill="url(#shadow)" />
+
+  <!-- LEFT EARRING -->
+  <g transform="translate(140, 100)" filter="drop-shadow(0 8px 12px rgba(0,0,0,0.1))">
+    <!-- Gold Hook -->
+    <path d="M0,-22 C-12,-22 -12,0 0,6" fill="none" stroke="url(#gold)" stroke-width="2.5" />
+    
+    <!-- Blue Flower Top -->
+    <g transform="translate(0, 12)">
+      <circle cx="0" cy="0" r="13" fill="url(#gold)" />
+      <!-- Petals -->
+      <circle cx="0" cy="-6" r="4.5" fill="url(#blue-accent)" />
+      <circle cx="6" cy="-3" r="4.5" fill="url(#blue-accent)" />
+      <circle cx="6" cy="3" r="4.5" fill="url(#blue-accent)" />
+      <circle cx="0" cy="6" r="4.5" fill="url(#blue-accent)" />
+      <circle cx="-6" cy="3" r="4.5" fill="url(#blue-accent)" />
+      <circle cx="-6" cy="-3" r="4.5" fill="url(#blue-accent)" />
+      <!-- Core -->
+      <circle cx="0" cy="0" r="3.5" fill="url(#gold)" />
+    </g>
+
+    <!-- Connector -->
+    <rect x="-1.5" y="24" width="3" height="10" fill="url(#gold)" />
+
+    <!-- Teal/Seafoam Ombre Drop -->
+    <g transform="translate(0, 80)">
+      <!-- Pear-shaped loop -->
+      <path d="M0,-46 C18,-18 24,10 0,22 C-24,10 -18,-18 0,-46 Z" fill="url(#seafoam)" stroke="url(#gold)" stroke-width="1.8" />
+      <path d="M0,-38 C12,-12 16,6 0,14 C-16,6 -12,-12 0,-38 Z" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="1.5,3.5" opacity="0.75" />
+    </g>
+  </g>
+
+  <!-- RIGHT EARRING -->
+  <g transform="translate(260, 100)" filter="drop-shadow(0 8px 12px rgba(0,0,0,0.1))">
+    <!-- Gold Hook -->
+    <path d="M0,-22 C-12,-22 -12,0 0,6" fill="none" stroke="url(#gold)" stroke-width="2.5" />
+    
+    <!-- Blue Flower Top -->
+    <g transform="translate(0, 12)">
+      <circle cx="0" cy="0" r="13" fill="url(#gold)" />
+      <!-- Petals -->
+      <circle cx="0" cy="-6" r="4.5" fill="url(#blue-accent)" />
+      <circle cx="6" cy="-3" r="4.5" fill="url(#blue-accent)" />
+      <circle cx="6" cy="3" r="4.5" fill="url(#blue-accent)" />
+      <circle cx="0" cy="6" r="4.5" fill="url(#blue-accent)" />
+      <circle cx="-6" cy="3" r="4.5" fill="url(#blue-accent)" />
+      <circle cx="-6" cy="-3" r="4.5" fill="url(#blue-accent)" />
+      <!-- Core -->
+      <circle cx="0" cy="0" r="3.5" fill="url(#gold)" />
+    </g>
+
+    <!-- Connector -->
+    <rect x="-1.5" y="24" width="3" height="10" fill="url(#gold)" />
+
+    <!-- Teal/Seafoam Ombre Drop -->
+    <g transform="translate(0, 80)">
+      <!-- Pear-shaped loop -->
+      <path d="M0,-46 C18,-18 24,10 0,22 C-24,10 -18,-18 0,-46 Z" fill="url(#seafoam)" stroke="url(#gold)" stroke-width="1.8" />
+      <path d="M0,-38 C12,-12 16,6 0,14 C-16,6 -12,-12 0,-38 Z" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="1.5,3.5" opacity="0.75" />
+    </g>
+  </g>
+</svg>

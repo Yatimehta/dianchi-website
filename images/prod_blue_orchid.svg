@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fafafc" />
+      <stop offset="100%" stop-color="#f0f0f4" />
+    </linearGradient>
+    <!-- Soft Shadows -->
+    <radialGradient id="shadow-grad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <!-- Metallic Platinum/Gold -->
+    <linearGradient id="platinum-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="40%" stop-color="#e2e8f0" />
+      <stop offset="70%" stop-color="#94a3b8" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6d365" />
+      <stop offset="100%" stop-color="#bf953f" />
+    </linearGradient>
+    <!-- Deep Blue Enamel -->
+    <linearGradient id="deep-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="60%" stop-color="#1d4ed8" />
+      <stop offset="100%" stop-color="#172554" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bg-grad)" />
+
+  <!-- Shadow -->
+  <ellipse cx="200" cy="340" rx="75" ry="12" fill="url(#shadow-grad)" />
+
+  <!-- Twisted Ring Band (Bottom/Middle) -->
+  <g transform="translate(200, 240)" filter="drop-shadow(0 4px 8px rgba(0,0,0,0.15))">
+    <!-- Twisted effect - overlay loops -->
+    <ellipse cx="0" cy="40" rx="35" ry="25" fill="none" stroke="url(#platinum-grad)" stroke-width="8" />
+    <path d="M-30,48 Q0,25 30,48" fill="none" stroke="url(#platinum-grad)" stroke-width="7" />
+    <path d="M-35,38 Q0,10 35,38" fill="none" stroke="url(#gold-grad)" stroke-width="3" />
+  </g>
+
+  <!-- Large Orchid Flower Head -->
+  <g transform="translate(200, 175)" filter="drop-shadow(0px 10px 20px rgba(0,0,0,0.2))">
+    <!-- Outer/Under Petals (5 petals of deep blue enamel) -->
+    <g id="petals">
+      <!-- Petal 1 (Top) -->
+      <path d="M0,0 C-25,-55 25,-55 0,0" fill="url(#deep-blue)" stroke="url(#platinum-grad)" stroke-width="1.5" />
+      <!-- Petal 2 (Top Right) -->
+      <path d="M0,0 C-25,-55 25,-55 0,0" fill="url(#deep-blue)" stroke="url(#platinum-grad)" stroke-width="1.5" transform="rotate(72)" />
+      <!-- Petal 3 (Bottom Right) -->
+      <path d="M0,0 C-25,-55 25,-55 0,0" fill="url(#deep-blue)" stroke="url(#platinum-grad)" stroke-width="1.5" transform="rotate(144)" />
+      <!-- Petal 4 (Bottom Left) -->
+      <path d="M0,0 C-25,-55 25,-55 0,0" fill="url(#deep-blue)" stroke="url(#platinum-grad)" stroke-width="1.5" transform="rotate(216)" />
+      <!-- Petal 5 (Top Left) -->
+      <path d="M0,0 C-25,-55 25,-55 0,0" fill="url(#deep-blue)" stroke="url(#platinum-grad)" stroke-width="1.5" transform="rotate(288)" />
+    </g>
+
+    <!-- Diamond Pavé Edging on all Petals (Simulated with dashes/dots) -->
+    <g stroke="#ffffff" stroke-width="2.5" stroke-dasharray="2,3" fill="none">
+      <path d="M0,0 C-25,-55 25,-55 0,0" />
+      <path d="M0,0 C-25,-55 25,-55 0,0" transform="rotate(72)" />
+      <path d="M0,0 C-25,-55 25,-55 0,0" transform="rotate(144)" />
+      <path d="M0,0 C-25,-55 25,-55 0,0" transform="rotate(216)" />
+      <path d="M0,0 C-25,-55 25,-55 0,0" transform="rotate(288)" />
+    </g>
+
+    <!-- Inner Flower Structure (3 wavy gold-tipped elements) -->
+    <g stroke="url(#gold-grad)" stroke-width="2.5" fill="none">
+      <path d="M0,0 Q15,-20 10,-35" />
+      <path d="M0,0 Q-15,-20 -10,-35" />
+      <path d="M0,0 Q0,25 0,38" />
+    </g>
+
+    <!-- Center Solitaire Cluster -->
+    <circle cx="10" cy="-35" r="3.5" fill="#ffffff" filter="drop-shadow(0 0 2px #fff)" />
+    <circle cx="-10" cy="-35" r="3.5" fill="#ffffff" filter="drop-shadow(0 0 2px #fff)" />
+    <circle cx="0" cy="38" r="3.5" fill="#ffffff" filter="drop-shadow(0 0 2px #fff)" />
+
+    <!-- Center Core Brilliant Diamond -->
+    <circle cx="0" cy="0" r="11" fill="url(#platinum-grad)" stroke="url(#gold-grad)" stroke-width="1.5" />
+    <polygon points="0,-9 7,-4 7,4 0,9 -7,4 -7,-4" fill="#ffffff" opacity="0.9" />
+    <circle cx="0" cy="0" r="4.5" fill="#ffffff" />
+  </g>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Soft Shadows -->
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <!-- Blue Enamel -->
+    <linearGradient id="blue-enamel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <!-- Platinum metal -->
+    <linearGradient id="plat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Clean Plain White Background -->
+  <rect width="100%" height="100%" fill="#ffffff" />
+
+  <!-- Shadow / Reflection -->
+  <ellipse cx="200" cy="340" rx="90" ry="12" fill="url(#shadow)" />
+  
+  <!-- Soft reflection beneath the piece -->
+  <g transform="translate(0, 360) scale(1, -0.25)" opacity="0.15" filter="blur(2px)">
+    <!-- Mirror of earrings -->
+    <g transform="translate(130, -180)">
+      <path d="M0,-60 C12,-55 25,-40 28,-25 C30,-12 25,10 0,35 C-25,10 -30,-12 -28,-25 C-25,-40 -12,-55 0,-60 Z" fill="url(#blue-enamel)" />
+    </g>
+    <g transform="translate(270, -180) scale(-1, 1)">
+      <path d="M0,-60 C12,-55 25,-40 28,-25 C30,-12 25,10 0,35 C-25,10 -30,-12 -28,-25 C-25,-40 -12,-55 0,-60 Z" fill="url(#blue-enamel)" />
+    </g>
+  </g>
+
+  <!-- LEFT EARRING -->
+  <g transform="translate(130, 180)" filter="drop-shadow(0 8px 12px rgba(0,0,0,0.1))">
+    <!-- Flame Outer Ring (Platinum + Diamonds) -->
+    <path d="M0,-70 C20,-60 35,-40 38,-20 C40,5 30,30 0,60 C-30,30 -40,5 -38,-20 C-35,-40 -20,-60 0,-70 Z" fill="url(#plat)" stroke="#cbd5e1" stroke-width="0.5" />
+    
+    <!-- Pavé Diamond Dots -->
+    <path d="M0,-66 C18,-56 31,-38 34,-19 C36,4 26,26 0,53 C-26,26 -36,4 -34,-19 C-31,-38 -18,-56 0,-66 Z" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="2,3" />
+
+    <!-- Blue Enamel Inner Fill -->
+    <path d="M0,-58 C12,-50 22,-35 24,-17 C26,2 18,20 0,42 C-18,20 -26,2 -24,-17 C-22,-35 -12,-50 0,-58 Z" fill="url(#blue-enamel)" />
+
+    <!-- Center Spine Accent (Platinum) -->
+    <path d="M0,-50 C0,-10 0,15 0,30" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+  </g>
+
+  <!-- RIGHT EARRING -->
+  <g transform="translate(270, 180) scale(-1, 1)" filter="drop-shadow(0 8px 12px rgba(0,0,0,0.1))">
+    <!-- Flame Outer Ring (Platinum + Diamonds) -->
+    <path d="M0,-70 C20,-60 35,-40 38,-20 C40,5 30,30 0,60 C-30,30 -40,5 -38,-20 C-35,-40 -20,-60 0,-70 Z" fill="url(#plat)" stroke="#cbd5e1" stroke-width="0.5" />
+    
+    <!-- Pavé Diamond Dots -->
+    <path d="M0,-66 C18,-56 31,-38 34,-19 C36,4 26,26 0,53 C-26,26 -36,4 -34,-19 C-31,-38 -18,-56 0,-66 Z" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="2,3" />
+
+    <!-- Blue Enamel Inner Fill -->
+    <path d="M0,-58 C12,-50 22,-35 24,-17 C26,2 18,20 0,42 C-18,20 -26,2 -24,-17 C-22,-35 -12,-50 0,-58 Z" fill="url(#blue-enamel)" />
+
+    <!-- Center Spine Accent (Platinum) -->
+    <path d="M0,-50 C0,-10 0,15 0,30" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+  </g>
+</svg>

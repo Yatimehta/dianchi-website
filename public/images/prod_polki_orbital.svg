@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fafafc" />
+      <stop offset="100%" stop-color="#f0f0f4" />
+    </linearGradient>
+    <!-- Soft Shadows -->
+    <radialGradient id="shadow-grad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <!-- Platinum Polished Metallic -->
+    <linearGradient id="platinum-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="30%" stop-color="#f1f5f9" />
+      <stop offset="70%" stop-color="#cbd5e1" />
+      <stop offset="100%" stop-color="#64748b" />
+    </linearGradient>
+    <!-- Highlight Overlay -->
+    <linearGradient id="shine-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bg-grad)" />
+
+  <!-- Shadow -->
+  <ellipse cx="200" cy="340" rx="75" ry="10" fill="url(#shadow-grad)" />
+
+  <!-- Silver Chain -->
+  <path d="M100,-20 Q200,170 300,-20" fill="none" stroke="url(#platinum-grad)" stroke-width="2" stroke-dasharray="3,3" opacity="0.75" />
+  
+  <!-- Pendant Loop / Bail -->
+  <rect x="195" y="118" width="10" height="16" rx="2" fill="url(#platinum-grad)" stroke="#94a3b8" stroke-width="0.8" />
+
+  <!-- Twisted Knot Pendant (Polki Orbital) -->
+  <g transform="translate(200, 185)" filter="drop-shadow(0px 8px 16px rgba(0,0,0,0.15))">
+    <!-- Twisted orbital ring path 1 -->
+    <path d="M-30,-20 C-55,20 0,60 30,20 C50,-10 10,-50 -20,-30 C-40,-10 -20,40 10,35" 
+          fill="none" stroke="url(#platinum-grad)" stroke-width="12" stroke-linecap="round" />
+    
+    <!-- Inner Highlight for metal polish -->
+    <path d="M-30,-20 C-55,20 0,60 30,20 C50,-10 10,-50 -20,-30 C-40,-10 -20,40 10,35" 
+          fill="none" stroke="url(#shine-grad)" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Orbital Loop overlay path 2 (creates 3D knot wrap) -->
+    <path d="M20,-35 C40,-10 30,40 -10,35 C-45,30 -50,-10 -15,-20" 
+          fill="none" stroke="url(#platinum-grad)" stroke-width="12" stroke-linecap="round" />
+
+    <!-- Diamond Accent (Polki Gemstone setting) -->
+    <g transform="translate(0, 5)">
+      <!-- Octagonal Polki bezel -->
+      <polygon points="-12,-12 0,-16 12,-12 16,0 12,12 0,16 -12,12 -16,0" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1" />
+      <!-- Polki uncut diamond texture (faceted lines) -->
+      <polygon points="-9,-9 0,-12 9,-9 12,0 9,9 0,12 -9,9 -12,0" fill="#ffffff" />
+      <!-- Facet divisions -->
+      <line x1="0" y1="0" x2="0" y2="-12" stroke="#cbd5e1" stroke-width="0.5" />
+      <line x1="0" y1="0" x2="9" y2="-9" stroke="#cbd5e1" stroke-width="0.5" />
+      <line x1="0" y1="0" x2="12" y2="0" stroke="#cbd5e1" stroke-width="0.5" />
+      <line x1="0" y1="0" x2="9" y2="9" stroke="#cbd5e1" stroke-width="0.5" />
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#cbd5e1" stroke-width="0.5" />
+      <line x1="0" y1="0" x2="-9" y2="9" stroke="#cbd5e1" stroke-width="0.5" />
+      <line x1="0" y1="0" x2="-12" y2="0" stroke="#cbd5e1" stroke-width="0.5" />
+      <line x1="0" y1="0" x2="-9" y2="-9" stroke="#cbd5e1" stroke-width="0.5" />
+
+      <!-- Center bright spot -->
+      <circle cx="0" cy="0" r="3" fill="#ffffff" filter="drop-shadow(0 0 2px #fff)" />
+    </g>
+  </g>
+</svg>

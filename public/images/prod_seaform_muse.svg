@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fafafc" />
+      <stop offset="100%" stop-color="#f0f0f4" />
+    </linearGradient>
+    <!-- Shadows -->
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <!-- Gold Metallics -->
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6d365" />
+      <stop offset="100%" stop-color="#bf953f" />
+    </linearGradient>
+    <linearGradient id="gold-highlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#f6d365" />
+      <stop offset="100%" stop-color="#aa7c11" />
+    </linearGradient>
+    <!-- Teal/Seafoam Ombré -->
+    <linearGradient id="seafoam-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" />     <!-- seafoam -->
+      <stop offset="50%" stop-color="#14b8a6" />    <!-- teal -->
+      <stop offset="100%" stop-color="#0f766e" />   <!-- dark teal -->
+    </linearGradient>
+    <!-- Blue Flower Center -->
+    <linearGradient id="blue-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bg-grad)" />
+
+  <!-- Shadows under earrings -->
+  <ellipse cx="140" cy="335" rx="35" ry="7" fill="url(#shadow)" />
+  <ellipse cx="260" cy="335" rx="35" ry="7" fill="url(#shadow)" />
+
+  <!-- EARRING 1 (Left) -->
+  <g transform="translate(140, 100)" filter="drop-shadow(0px 8px 12px rgba(0,0,0,0.12))">
+    <!-- Hook -->
+    <path d="M0,-25 C-15,-25 -15,0 0,5" fill="none" stroke="url(#gold-highlight)" stroke-width="2.5" />
+    <!-- Blue Flower Top -->
+    <g transform="translate(0, 10)">
+      <circle cx="0" cy="0" r="14" fill="url(#gold-grad)" stroke="#9a7020" stroke-width="0.5" />
+      <!-- Petals -->
+      <circle cx="0" cy="-7" r="5" fill="url(#blue-grad)" />
+      <circle cx="7" cy="-3" r="5" fill="url(#blue-grad)" />
+      <circle cx="7" cy="4" r="5" fill="url(#blue-grad)" />
+      <circle cx="0" cy="7" r="5" fill="url(#blue-grad)" />
+      <circle cx="-7" cy="4" r="5" fill="url(#blue-grad)" />
+      <circle cx="-7" cy="-3" r="5" fill="url(#blue-grad)" />
+      <!-- Gold Center -->
+      <circle cx="0" cy="0" r="4" fill="url(#gold-grad)" />
+      <circle cx="0" cy="0" r="1.5" fill="#ffffff" />
+    </g>
+    <!-- Connector Link -->
+    <rect x="-2" y="24" width="4" height="12" rx="2" fill="url(#gold-grad)" />
+    
+    <!-- Teal Drop Main Piece -->
+    <g transform="translate(0, 85)">
+      <!-- Pear-shaped teardrop -->
+      <path d="M0,-55 C22,-20 30,10 0,25 C-30,10 -22,-20 0,-55 Z" fill="url(#seafoam-grad)" stroke="url(#gold-highlight)" stroke-width="2" />
+      <!-- Gold Accent Trim -->
+      <path d="M0,-45 C15,-15 20,5 0,16 C-20,5 -15,-15 0,-45 Z" fill="none" stroke="url(#gold-grad)" stroke-width="1.2" opacity="0.6" />
+      <!-- Diamond Accent in bottom center -->
+      <circle cx="0" cy="0" r="3.5" fill="#ffffff" filter="drop-shadow(0 0 2px #fff)" />
+      <circle cx="0" cy="0" r="1.5" fill="#e0e0e0" />
+    </g>
+  </g>
+
+  <!-- EARRING 2 (Right) -->
+  <g transform="translate(260, 100)" filter="drop-shadow(0px 8px 12px rgba(0,0,0,0.12))">
+    <!-- Hook -->
+    <path d="M0,-25 C-15,-25 -15,0 0,5" fill="none" stroke="url(#gold-highlight)" stroke-width="2.5" />
+    <!-- Blue Flower Top -->
+    <g transform="translate(0, 10)">
+      <circle cx="0" cy="0" r="14" fill="url(#gold-grad)" stroke="#9a7020" stroke-width="0.5" />
+      <!-- Petals -->
+      <circle cx="0" cy="-7" r="5" fill="url(#blue-grad)" />
+      <circle cx="7" cy="-3" r="5" fill="url(#blue-grad)" />
+      <circle cx="7" cy="4" r="5" fill="url(#blue-grad)" />
+      <circle cx="0" cy="7" r="5" fill="url(#blue-grad)" />
+      <circle cx="-7" cy="4" r="5" fill="url(#blue-grad)" />
+      <circle cx="-7" cy="-3" r="5" fill="url(#blue-grad)" />
+      <!-- Gold Center -->
+      <circle cx="0" cy="0" r="4" fill="url(#gold-grad)" />
+      <circle cx="0" cy="0" r="1.5" fill="#ffffff" />
+    </g>
+    <!-- Connector Link -->
+    <rect x="-2" y="24" width="4" height="12" rx="2" fill="url(#gold-grad)" />
+    
+    <!-- Teal Drop Main Piece -->
+    <g transform="translate(0, 85)">
+      <!-- Pear-shaped teardrop -->
+      <path d="M0,-55 C22,-20 30,10 0,25 C-30,10 -22,-20 0,-55 Z" fill="url(#seafoam-grad)" stroke="url(#gold-highlight)" stroke-width="2" />
+      <!-- Gold Accent Trim -->
+      <path d="M0,-45 C15,-15 20,5 0,16 C-20,5 -15,-15 0,-45 Z" fill="none" stroke="url(#gold-grad)" stroke-width="1.2" opacity="0.6" />
+      <!-- Diamond Accent in bottom center -->
+      <circle cx="0" cy="0" r="3.5" fill="#ffffff" filter="drop-shadow(0 0 2px #fff)" />
+      <circle cx="0" cy="0" r="1.5" fill="#e0e0e0" />
+    </g>
+  </g>
+</svg>

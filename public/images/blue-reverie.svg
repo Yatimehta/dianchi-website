@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Soft Shadows -->
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <!-- Gold Metallic -->
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6d365" />
+      <stop offset="100%" stop-color="#bf953f" />
+    </linearGradient>
+    <!-- Multi-Tone Blue Enamel -->
+    <linearGradient id="blue-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <linearGradient id="blue-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e40af" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+    <!-- Diamond -->
+    <radialGradient id="diamond-shine" cx="0.3" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </radialGradient>
+  </defs>
+
+  <!-- Clean Plain White Background -->
+  <rect width="100%" height="100%" fill="#ffffff" />
+
+  <!-- Shadow / Reflection -->
+  <ellipse cx="200" cy="340" rx="80" ry="10" fill="url(#shadow)" />
+
+  <!-- Chain (Gold) -->
+  <path d="M100,-20 Q200,160 300,-20" fill="none" stroke="url(#gold)" stroke-width="2" stroke-dasharray="3,3" opacity="0.6" />
+  <rect x="194" y="112" width="12" height="18" rx="2" fill="url(#gold)" />
+
+  <!-- Flower Pendant -->
+  <g transform="translate(200, 185)" filter="drop-shadow(0 8px 16px rgba(0,0,0,0.15))">
+    <!-- Outer Gold Border for Flower -->
+    <circle cx="0" cy="0" r="50" fill="url(#gold)" />
+
+    <!-- 6 Flower Petals -->
+    <g id="petals">
+      <!-- Petal 1 -->
+      <path d="M0,0 C-18,-45 18,-45 0,0" fill="url(#blue-dark)" stroke="url(#gold)" stroke-width="1.5" />
+      <path d="M0,0 C-12,-35 12,-35 0,0" fill="url(#blue-light)" />
+      <!-- Petal 2 -->
+      <path d="M0,0 C-18,-45 18,-45 0,0" fill="url(#blue-dark)" stroke="url(#gold)" stroke-width="1.5" transform="rotate(60)" />
+      <path d="M0,0 C-12,-35 12,-35 0,0" fill="url(#blue-light)" transform="rotate(60)" />
+      <!-- Petal 3 -->
+      <path d="M0,0 C-18,-45 18,-45 0,0" fill="url(#blue-dark)" stroke="url(#gold)" stroke-width="1.5" transform="rotate(120)" />
+      <path d="M0,0 C-12,-35 12,-35 0,0" fill="url(#blue-light)" transform="rotate(120)" />
+      <!-- Petal 4 -->
+      <path d="M0,0 C-18,-45 18,-45 0,0" fill="url(#blue-dark)" stroke="url(#gold)" stroke-width="1.5" transform="rotate(180)" />
+      <path d="M0,0 C-12,-35 12,-35 0,0" fill="url(#blue-light)" transform="rotate(180)" />
+      <!-- Petal 5 -->
+      <path d="M0,0 C-18,-45 18,-45 0,0" fill="url(#blue-dark)" stroke="url(#gold)" stroke-width="1.5" transform="rotate(240)" />
+      <path d="M0,0 C-12,-35 12,-35 0,0" fill="url(#blue-light)" transform="rotate(240)" />
+      <!-- Petal 6 -->
+      <path d="M0,0 C-18,-45 18,-45 0,0" fill="url(#blue-dark)" stroke="url(#gold)" stroke-width="1.5" transform="rotate(300)" />
+      <path d="M0,0 C-12,-35 12,-35 0,0" fill="url(#blue-light)" transform="rotate(300)" />
+    </g>
+
+    <!-- Diamond Pavé accents between petals -->
+    <g fill="#ffffff">
+      <circle cx="0" cy="-45" r="2.5" />
+      <circle cx="39" cy="-22" r="2.5" transform="rotate(30)" />
+      <circle cx="39" cy="22" r="2.5" transform="rotate(30)" />
+      <circle cx="0" cy="45" r="2.5" />
+      <circle cx="-39" cy="22" r="2.5" transform="rotate(30)" />
+      <circle cx="-39" cy="-22" r="2.5" transform="rotate(30)" />
+    </g>
+
+    <!-- Center Gold Bezel -->
+    <circle cx="0" cy="0" r="16" fill="url(#gold)" />
+
+    <!-- Center Solitaire Diamond -->
+    <circle cx="0" cy="0" r="12" fill="url(#diamond-shine)" />
+    <!-- Diamond Facets -->
+    <polygon points="0,-12 4,-4 11,-4 6,2 8,9 0,5 -8,9 -6,2 -11,-4 -4,-4" fill="#ffffff" opacity="0.85" />
+    <circle cx="-2" cy="-2" r="3" fill="#ffffff" filter="blur(1px)" />
+  </g>
+</svg>

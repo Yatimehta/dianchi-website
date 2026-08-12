@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Soft Shadows -->
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <!-- Silver Gradients -->
+    <linearGradient id="silver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#cbd5e1" />
+      <stop offset="100%" stop-color="#64748b" />
+    </linearGradient>
+    <!-- Warm Gold center stone -->
+    <radialGradient id="gold-gem" cx="0.5" cy="0.5" r="0.5" fx="0.3" fy="0.3">
+      <stop offset="0%" stop-color="#fffbeb" />
+      <stop offset="40%" stop-color="#fbbf24" />
+      <stop offset="85%" stop-color="#b45309" />
+      <stop offset="100%" stop-color="#78350f" />
+    </radialGradient>
+  </defs>
+
+  <!-- Clean Plain White Background -->
+  <rect width="100%" height="100%" fill="#ffffff" />
+
+  <!-- Shadow / Reflection -->
+  <ellipse cx="140" cy="300" rx="32" ry="6" fill="url(#shadow)" />
+  <ellipse cx="260" cy="300" rx="32" ry="6" fill="url(#shadow)" />
+
+  <!-- LEFT STUD -->
+  <g transform="translate(140, 180)" filter="drop-shadow(0px 8px 12px rgba(0,0,0,0.12))">
+    <!-- Starburst Polished Silver shape -->
+    <path d="M0,-40 L9,-15 L35,-25 L16,-3 L38,15 L10,13 L16,38 L0,18 L-16,38 L-10,13 L-38,15 L-16,-3 L-35,-25 L-9,-15 Z" fill="url(#silver)" stroke="#94a3b8" stroke-width="0.8" />
+    <path d="M0,-32 L7,-11 L28,-19 L13,-2 L30,12 L8,10 L13,30 L0,14 L-13,30 L-8,10 L-30,12 L-13,-2 L-28,-19 L-7,-11 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.6" />
+
+    <!-- Center Warm Gold Stone -->
+    <circle cx="0" cy="0" r="13" fill="url(#silver)" stroke="#94a3b8" stroke-width="0.8" />
+    <circle cx="0" cy="0" r="10" fill="url(#gold-gem)" stroke="#b45309" stroke-width="0.5" />
+    
+    <!-- Sparkle spot -->
+    <circle cx="0" cy="0" r="2.5" fill="#ffffff" filter="drop-shadow(0 0 2px #fff)" />
+  </g>
+
+  <!-- RIGHT STUD -->
+  <g transform="translate(260, 180)" filter="drop-shadow(0px 8px 12px rgba(0,0,0,0.12))">
+    <!-- Starburst Polished Silver shape -->
+    <path d="M0,-40 L9,-15 L35,-25 L16,-3 L38,15 L10,13 L16,38 L0,18 L-16,38 L-10,13 L-38,15 L-16,-3 L-35,-25 L-9,-15 Z" fill="url(#silver)" stroke="#94a3b8" stroke-width="0.8" />
+    <path d="M0,-32 L7,-11 L28,-19 L13,-2 L30,12 L8,10 L13,30 L0,14 L-13,30 L-8,10 L-30,12 L-13,-2 L-28,-19 L-7,-11 Z" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.6" />
+
+    <!-- Center Warm Gold Stone -->
+    <circle cx="0" cy="0" r="13" fill="url(#silver)" stroke="#94a3b8" stroke-width="0.8" />
+    <circle cx="0" cy="0" r="10" fill="url(#gold-gem)" stroke="#b45309" stroke-width="0.5" />
+    
+    <!-- Sparkle spot -->
+    <circle cx="0" cy="0" r="2.5" fill="#ffffff" filter="drop-shadow(0 0 2px #fff)" />
+  </g>
+</svg>

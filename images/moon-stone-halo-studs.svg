@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Soft Shadows -->
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <!-- Platinum/Silver -->
+    <linearGradient id="plat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+    <!-- Gold bezel -->
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6d365" />
+      <stop offset="100%" stop-color="#bf953f" />
+    </linearGradient>
+  </defs>
+
+  <!-- Clean Plain White Background -->
+  <rect width="100%" height="100%" fill="#ffffff" />
+
+  <!-- Shadow / Reflection -->
+  <ellipse cx="140" cy="300" rx="30" ry="6" fill="url(#shadow)" />
+  <ellipse cx="260" cy="300" rx="30" ry="6" fill="url(#shadow)" />
+
+  <!-- LEFT STUD -->
+  <g transform="translate(140, 180)" filter="drop-shadow(0px 6px 10px rgba(0,0,0,0.12))">
+    <!-- Square Bezel Outer (Halo frame) -->
+    <rect x="-35" y="-35" width="70" height="70" rx="12" fill="url(#plat)" stroke="#cbd5e1" stroke-width="0.8" />
+    
+    <!-- Outer Diamond Pavé Halo (Dots on border) -->
+    <rect x="-30" y="-30" width="60" height="60" rx="9" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="2,3.5" filter="drop-shadow(0 0 1px #fff)" />
+    
+    <!-- Inner Bezel Ring (Gold) -->
+    <rect x="-20" y="-20" width="40" height="40" rx="6" fill="none" stroke="url(#gold)" stroke-width="2.5" />
+    
+    <!-- Center white diamond gemstone -->
+    <circle cx="0" cy="0" r="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.5" />
+    <polygon points="0,-9 3,-2 9,0 3,2 0,9 -3,2 -9,0 -3,-2" fill="#e2e8f0" opacity="0.6" />
+    <circle cx="0" cy="0" r="3" fill="#ffffff" filter="drop-shadow(0 0 2px #fff)" />
+  </g>
+
+  <!-- RIGHT STUD -->
+  <g transform="translate(260, 180)" filter="drop-shadow(0px 6px 10px rgba(0,0,0,0.12))">
+    <!-- Square Bezel Outer (Halo frame) -->
+    <rect x="-35" y="-35" width="70" height="70" rx="12" fill="url(#plat)" stroke="#cbd5e1" stroke-width="0.8" />
+    
+    <!-- Outer Diamond Pavé Halo (Dots on border) -->
+    <rect x="-30" y="-30" width="60" height="60" rx="9" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="2,3.5" filter="drop-shadow(0 0 1px #fff)" />
+    
+    <!-- Inner Bezel Ring (Gold) -->
+    <rect x="-20" y="-20" width="40" height="40" rx="6" fill="none" stroke="url(#gold)" stroke-width="2.5" />
+    
+    <!-- Center white diamond gemstone -->
+    <circle cx="0" cy="0" r="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.5" />
+    <polygon points="0,-9 3,-2 9,0 3,2 0,9 -3,2 -9,0 -3,-2" fill="#e2e8f0" opacity="0.6" />
+    <circle cx="0" cy="0" r="3" fill="#ffffff" filter="drop-shadow(0 0 2px #fff)" />
+  </g>
+</svg>
